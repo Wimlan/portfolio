@@ -86,12 +86,15 @@ function Coding() {
             <p>React, Vue.js, Tailwind CSS</p>
             <h2>Backend technology</h2>
             <p>.NET, Node.js, Express</p>
+            <h2>Content Management Systems</h2>
+            <p>WordPress, Shopify, Headless CMS</p>
             <h2>Databases</h2>
             <p>PostgreSQL, SQLite</p>
             <h2>Cloud (Azure)</h2>
             <p>
               Azure DevOps, Azure Portal, Azure Storage Explorer, Microsoft
-              Entra(coursework)
+              Entra(coursework), Microsoft Defender(coursework), Microsoft
+              Purview(coursework)
             </p>
             <h2>UX/UI & Accessibility</h2>
             <p>Figma, User-Centered Design, WCAG</p>

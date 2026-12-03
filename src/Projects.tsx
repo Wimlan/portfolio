@@ -2,6 +2,20 @@ import "./assets/coding.css";
 
 const projects = [
   {
+    title: "Dev Checklists",
+    link: "https://wimlan.github.io/DevChecklists/index.html",
+    languages: ["Accessibility", "WCAG", "Inclusive Design"],
+    img: "assets/img/dev-checklist.png",
+    repo: [
+      {
+        link: "https://github.com/Wimlan/DevChecklists",
+        name: "GitHub Repository",
+      },
+    ],
+    description:
+      "A collection of development checklists for building accessible, WCAG-aware digital experiences. Choose a checklist to get started.",
+  },
+  {
     title: "The Theatre Library",
     link: "https://thetheatrelibrary.onrender.com",
     languages: [
@@ -109,7 +123,11 @@ function Projects() {
 
               <img
                 src={project.img}
-                alt={project.title}
+                alt={
+                  project.title === "Dev Checklists"
+                    ? "Daily checklist notebooks"
+                    : project.title
+                }
                 style={{ width: "600px" }}
               />
 
